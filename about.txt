@@ -1,3 +1,3 @@
 About Our College
-Welcome to our college.
+Welcome to CollegeWebsite from GitHub
 Our college provides quality education.
