@@ -1,3 +1,4 @@
 About Our College
-Welcome to CollegeWebsite from GitHub
+Welcome to CollegeWebsite from GitHub.
 Our college provides quality education.
+Welcome to our college from local developer.
